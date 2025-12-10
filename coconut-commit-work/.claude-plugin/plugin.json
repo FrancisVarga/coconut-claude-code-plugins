@@ -1,0 +1,10 @@
+{
+  "name": "coconut-commit-work",
+  "version": "0.2.0",
+  "description": "Intelligent git commits with semantic grouping, conventional commit messages, emoji prefixes, user stories, and parallel sub-agent execution",
+  "author": {
+    "name": "francis",
+    "email": "francis@phili-tech.org"
+  },
+  "keywords": ["git", "commit", "conventional-commits", "automation", "workflow", "parallel", "sub-agents"]
+}
