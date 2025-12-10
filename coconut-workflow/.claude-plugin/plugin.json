@@ -1,0 +1,12 @@
+{
+  "name": "coconut-workflow",
+  "version": "0.1.0",
+  "description": "Interactive workflow creation assistant that helps teams create Claude Code slash commands through conversational requirements gathering",
+  "author": {
+    "name": "Francis Varga",
+    "email": "francis@phili-tech.org"
+  },
+  "repository": "https://github.com/FrancisVarga/my-claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["workflow", "commands", "automation", "team-standards"]
+}
