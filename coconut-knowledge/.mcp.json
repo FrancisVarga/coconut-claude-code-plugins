@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "coconut-knowledge-mcp": {
+      "command": "uvx",
+      "args": [
+        "chroma-mcp",
+        "--client-type", "persistent",
+        "--data-dir", "${CLAUDE_PLUGIN_ROOT}/data/chroma"
+      ],
+      "env": {
+        "CHROMA_DATA_DIR": "${CLAUDE_PLUGIN_ROOT}/data/chroma"
+      }
+    }
+  }
+}

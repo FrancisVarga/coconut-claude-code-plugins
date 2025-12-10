@@ -1,0 +1,3 @@
+# ChromaDB persistent storage (keep directory structure, ignore data)
+data/chroma/*
+!data/chroma/.gitkeep

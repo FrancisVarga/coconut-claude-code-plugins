@@ -1,0 +1,17 @@
+{
+  "name": "coconut-knowledge",
+  "version": "0.1.0",
+  "description": "Persistent project knowledge base with ChromaDB vector storage for Claude Code context awareness",
+  "author": {
+    "name": "Coconut",
+    "email": "coconut@claude-code-plugins.dev"
+  },
+  "keywords": [
+    "knowledge-graph",
+    "project-context",
+    "vector-search",
+    "chromadb",
+    "memory-bank",
+    "parallel-agents"
+  ]
+}
