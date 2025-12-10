@@ -1,0 +1,9 @@
+{
+  "name": "coconut-rules",
+  "version": "3.0.0",
+  "description": "Manage Claude Code rules with context-based loading, retrospective analysis, and knowledge graph integration",
+  "author": {
+    "name": "francis"
+  },
+  "keywords": ["rules", "claude-md", "organization", "configuration", "context", "performance", "taskmaster", "retrospective", "knowledge-graph"]
+}
