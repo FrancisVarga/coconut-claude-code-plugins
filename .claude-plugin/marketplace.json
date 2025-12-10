@@ -1,0 +1,43 @@
+{
+  "name": "coconut-claude-code-plugins",
+  "owner": {
+    "name": "Francis Varga",
+    "email": "francis@phili-tech.org"
+  },
+  "metadata": {
+    "description": "Coconut collection of Claude Code plugins for intelligent git workflows, rules management, and workflow automation",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "coconut-commit-work",
+      "source": "./coconut-commit-work",
+      "description": "Intelligent git commits with semantic grouping, conventional commit messages, emoji prefixes, user stories, and parallel sub-agent execution",
+      "version": "0.2.0",
+      "author": {
+        "name": "Francis Varga"
+      },
+      "keywords": ["git", "commit", "conventional-commits", "automation", "workflow"]
+    },
+    {
+      "name": "coconut-workflow",
+      "source": "./coconut-workflow",
+      "description": "Interactive workflow creation assistant that helps teams create Claude Code slash commands through conversational requirements gathering",
+      "version": "0.1.0",
+      "author": {
+        "name": "Francis Varga"
+      },
+      "keywords": ["workflow", "commands", "automation", "team-standards"]
+    },
+    {
+      "name": "coconut-rules",
+      "source": "./coconut-rules",
+      "description": "Manage Claude Code rules with context-based loading, retrospective analysis, and knowledge graph integration",
+      "version": "3.0.0",
+      "author": {
+        "name": "Francis Varga"
+      },
+      "keywords": ["rules", "claude-md", "organization", "configuration"]
+    }
+  ]
+}

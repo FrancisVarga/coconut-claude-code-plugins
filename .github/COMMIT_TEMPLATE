@@ -1,0 +1,27 @@
+# [emoji] [type](scope): Subject (max 50 chars)
+
+## Why (User Story)
+As a [role], I want [goal] so that [benefit].
+
+## What Changed
+-
+
+## Acceptance Criteria
+- [ ]
+
+## Notes
+
+# ---
+# Author: Francis Varga <francis@phili-tech.org>
+#
+# Emoji Reference:
+# ✨ feat     = New feature
+# 🐛 fix      = Bug fix
+# 📝 docs     = Documentation
+# 💄 style    = Formatting (no code change)
+# ♻️ refactor = Code restructure
+# ✅ test     = Tests
+# 🔧 chore    = Maintenance
+# ⚡ perf     = Performance
+# 👷 ci       = CI/CD
+# 📦 build    = Build system
